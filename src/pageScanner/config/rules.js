@@ -62,6 +62,8 @@ import linkNonHtmlFile from '../rules/link-non-html-file';
 import linkPointsToHtml from '../checks/link-points-to-html';
 import linkImproper from '../rules/link-improper';
 import linkHasValidHrefOrRole from '../checks/link-has-valid-href-or-role';
+import linkNaked from '../rules/link-naked';
+import linkIsNaked from '../checks/link-is-naked';
 import missingHeadings from '../rules/missing-headings';
 import hasSubheadingsIfLongContent from '../checks/has-subheadings-if-long-content';
 import imageAnimated from '../rules/img-animated';
@@ -100,6 +102,7 @@ export const rulesArray = [
 	imgAltEmpty,
 	linkNonHtmlFile,
 	linkImproper,
+	linkNaked,
 	missingHeadings,
 	imageAnimated,
 	ariaHiddenValidation,
@@ -143,6 +146,7 @@ export const checksArray = [
 	imgAltEmptyCheck,
 	linkPointsToHtml,
 	linkHasValidHrefOrRole,
+	linkIsNaked,
 	hasSubheadingsIfLongContent,
 	imageAnimatedCheck,
 	ariaLabelNotFoundCheck,

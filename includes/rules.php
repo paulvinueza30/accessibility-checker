@@ -330,6 +330,14 @@ return [
 		'ruleset'   => 'js',
 	],
 	[
+		'title'     => esc_html__( 'Naked Link', 'accessibility-checker' ),
+		'info_url'  => 'https://a11ychecker.com/help/link-naked',
+		'slug'      => 'link_naked',
+		'rule_type' => 'warning',
+		'summary'   => esc_html__( 'A Naked Link warning appears when a link\'s text content is just the raw URL (like "https://example.com" or "www.example.com"). This makes links harder to understand for screen reader users and provides poor user experience. Links should have descriptive text that explains where they lead or what action they perform. To fix a naked link, replace the URL text with descriptive text that explains the link\'s purpose, such as "Visit our homepage" instead of "www.example.com".', 'accessibility-checker' ),
+		'ruleset'   => 'js',
+	],
+	[
 		'title'     => esc_html__( 'Underlined Text', 'accessibility-checker' ),
 		'info_url'  => 'https://a11ychecker.com/help1978',
 		'slug'      => 'underlined_text',
